@@ -1,19 +1,11 @@
 ## Hi 👋
 
+- 🎓 I am an incoming Ph.D. student at **[Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/)** and **[Shanghai Innovation Institute (SII)](https://www.sii.edu.cn/)**.
+- 🔬 My research focuses on **multimodal large language models** and **post-training**.
+- 🧠 I also study **machine learning algorithms and their theoretical foundations**.
+- 💬 I’m always happy to discuss research and exchange ideas. For questions about my code, feel free to open an issue!
+- ✍️ Blog: **[Notes & Ideas](https://www.zhihu.com/people/94-69-57-65)**
 
+Thanks for visiting!
 
-
-
-- 🔭 I am a student majoring in Artificial Intelligence, currently dedicated to the research of machine learning algorithms.
-- 🌱 Meanwhile, I have a certain background in embedded development and am also interested in intelligent control algorithms implemented in C++.
-- ⚡ I have also done some superficial research on theoretical physics and pay attention to the application of physics knowledge in machine learning. I won the first prize in the 2024 National College Students Physics Competition.
-- 📫 If you have any questions about the content of my repository, please contact me via email or in the issue section. I'm glad my code has been helpful to you! Let's listen to nature and explore the world together!
-- my blog: https://www.cnblogs.com/zbohan
- 
-you are my <img src="https://count.getloli.com/@brandinzhang?theme=booru-ve"/> visitor，thank you!
-
-
-
-
-
-
+<img src="https://count.getloli.com/@brandinzhang?theme=booru-ve" alt="Visitor count" />
