@@ -6,6 +6,11 @@
 - 💬 I’m always happy to discuss research and exchange ideas. For questions about my code, feel free to open an issue!
 - ✍️ Blog: **[Notes & Ideas](https://www.zhihu.com/people/94-69-57-65)**
 
-Thanks for visiting!
 
+you are my
 <img src="https://count.getloli.com/@brandinzhang?theme=booru-ve" alt="Visitor count" />
+visitor！
+
+
+
+Thanks for visiting!
